@@ -21,8 +21,14 @@ jobs:
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
-      - name: Set up Racket
-      - name: Set up Racket
+      # The runner's Racket installation persists between jobs; drop the package
+      # of an earlier run so the current sources are installed fresh.
+      - name: Remove package left by an earlier run
+        shell: bash
+        run: |
+          for scope in installation user; do
+            raco pkg uninstall --force --batch --no-setup --scope "$scope" pcap 2>/dev/null || true
+          done
       - name: Install package
         run: raco pkg install --auto --link "$(pwd)"
       - name: Run tests
