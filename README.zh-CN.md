@@ -60,12 +60,12 @@ raco pkg install pcap
   IPv4（带选项）、IPv6 固定头（不解析扩展头）、TCP 与 UDP。不校验
   校验和。
 
-[参考手册](pcap/scribblings/pcap.scrbl)是包的一部分；安装后用
+[参考手册](pcap-doc/scribblings/pcap.scrbl)是包的一部分；安装后用
 `raco docs pcap` 阅读。
 
 ## API 文档与开发
 
-[权威 Scribble API 手册](pcap/scribblings/pcap.scrbl)定义读取器契约、
+[权威 Scribble API 手册](pcap-doc/scribblings/pcap.scrbl)定义读取器契约、
 协议解析、错误行为及不支持的 pcapng 格式。现有测试覆盖四种 magic、
 截断及损坏输入。在安装 Racket 后，从仓库根目录运行：
 

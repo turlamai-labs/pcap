@@ -7,4 +7,4 @@
 (define pkg-desc "Pure-Racket reader for classic pcap capture files with Ethernet, IPv4/IPv6, TCP, and UDP dissection.")
 (define pkg-authors '("turlamai"))
 (define license 'MIT)
-(define test-omit-paths '("pcap/scribblings"))
+(define test-omit-paths '("pcap-doc"))

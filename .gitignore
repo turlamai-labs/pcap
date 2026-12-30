@@ -7,3 +7,4 @@ compiled/
 # Editor / OS noise
 *~
 .DS_Store
+/pcap-doc/doc/

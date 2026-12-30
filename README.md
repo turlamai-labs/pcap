@@ -52,11 +52,11 @@ packet count, timestamp, original length, EtherType and decoded payload.
 - Per packet, the reader keeps both lengths: `packet-data` holds exactly `incl_len` captured bytes, while `packet-orig-len` preserves the original wire length when the snapshot length truncated the packet.
 - Dissection covers Ethernet II (802.1Q/802.1ad VLAN tags, including QinQ), IPv4 (with options), the fixed IPv6 header (extension headers are not parsed), TCP, and UDP. Checksums are not validated.
 
-The [reference manual](pcap/scribblings/pcap.scrbl) is part of the package; after installing, read it with `raco docs pcap`.
+The [reference manual](pcap-doc/scribblings/pcap.scrbl) is part of the package; after installing, read it with `raco docs pcap`.
 
 ## API and development
 
-The [Scribble API manual](pcap/scribblings/pcap.scrbl) is authoritative for
+The [Scribble API manual](pcap-doc/scribblings/pcap.scrbl) is authoritative for
 reader contracts, dissection, error behavior and unsupported pcapng. The
 unit suite covers four magic variants, truncation and malformed inputs.
 From the repository root (Racket installed):
